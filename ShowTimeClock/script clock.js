@@ -13,7 +13,7 @@ function carregar() {
   
     msg.innerHTML = `Agora são ${hora}:${min}:${seg}`
   
-    if (hora >= 05 && hora < 12) {
+    if (hora >= 06 && hora < 12) {
       //console.log('if1') debugger para o console
       img.src = 'manha.png'
       document.body.style.background = '#ffb06f9b'
